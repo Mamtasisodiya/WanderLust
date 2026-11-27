@@ -111,7 +111,7 @@ app.use((req,res,next)=>{
 
 
 app.get("/", (req, res) => {
-    res.redirect("/listings");
+    res.send("HOME ROUTE WORKING");
 });
 
 app.use("/listings", listings);
